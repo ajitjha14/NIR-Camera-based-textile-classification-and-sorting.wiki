@@ -1,7 +1,7 @@
 # Goal of the project: Classify and sort the textile based on material (and) colour
 
-- Robot: ViperX-300
-- Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/vx300.html
+- **Robot**: ViperX-300
+- **Link**: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/vx300.html
 
 - Robot: Tiago
  
