@@ -13,7 +13,7 @@
 
 - Step 4: The robot picks the textile from this position and  places in the specific bins (depending upon the material) 
 
-Previous work:
+### Previous work:
 - Git: https://github.com/T-BonesLek/ur5_and_sim 
 
 
