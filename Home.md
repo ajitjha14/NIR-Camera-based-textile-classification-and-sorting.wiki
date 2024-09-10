@@ -11,9 +11,12 @@
 * Tiago SLAM: https://github.com/cyberbotics/webots_ros2/wiki/Example-TIAGo
 * Tiago ROS2 simulation: https://github.com/pal-robotics/tiago_simulation 
 
-* Important link, additional : 
+* Important link, additional :
+ 
 https://pal-robotics.com/blog/ros-2-developments-with-our-tiago-mobile-manipulator-and-ros-events/
+
 https://pal-robotics.com/blog/tiago-base-with-ros-noetic-ready-for-your-robotic-applications/
+
 ROS distributions: https://docs.ros.org/en/iron/Releases.html
 
 ## Work breakdown
