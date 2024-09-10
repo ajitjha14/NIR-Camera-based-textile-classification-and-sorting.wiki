@@ -3,7 +3,7 @@
 - Robot: ViperX-300
 - Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/vx300.html
 
-Work breakdown
+## Work breakdown
 
 - Step 1: Take NIR scan of textiles, and label them based on material e.g. polyester, cotton, wool
 
