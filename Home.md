@@ -4,7 +4,7 @@
 - Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/vx300.html
 
 - Robot: Tiago
-- Links: 
+ 
 * Tiago - ROS tutorials: https://wiki.ros.org/Robots/TIAGo/Tutorials
 * Tiago ROS2 https://github.com/pal-robotics/tiago_robot/tree/humble-devel?tab=readme-ov-file 
 * Webots ROS 2: https://github.com/cyberbotics/webots_ros2 
